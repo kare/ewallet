@@ -5,7 +5,7 @@ adress to mixed-case checksum case as defined in [EIP-55].
 
 Usage:
 
-    ewallet [command] [private key | address]
+	ewallet [command] [private key | address]
 
 The commands are:
 
