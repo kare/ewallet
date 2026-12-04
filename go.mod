@@ -1,6 +1,6 @@
 module kkn.fi/cmd/ewallet
 
-go 1.18
+go 1.23
 
 require (
 	github.com/ethereum/go-ethereum v1.10.26
